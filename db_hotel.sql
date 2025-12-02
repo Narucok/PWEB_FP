@@ -46,7 +46,6 @@ CREATE TABLE `bookings` (
 INSERT INTO `bookings` (`id`, `room_id`, `name`, `email`, `phone`, `checkIn`, `checkOut`, `created_at`, `updated_at`) VALUES
 (7, '1', 'melati', 'melati@gmail.com', '08421141412', '2025-01-09', '2025-02-20', '2024-12-07 11:46:25', '2024-12-07 11:46:25'),
 (8, '7', 'rose', 'rose@gmail.com', '08321313211', '2024-12-27', '2024-12-28', '2024-12-11 14:18:12', '2024-12-11 14:18:12'),
-(9, '4', 'zakyfathur', 'ZakyF@gmail.com', '08123131312', '2024-12-24', '2024-12-26', '2024-12-12 00:29:42', '2024-12-12 00:29:42');
 
 -- --------------------------------------------------------
 
@@ -101,7 +100,6 @@ CREATE TABLE `users` (
 INSERT INTO `users` (`id`, `name`, `email`, `phone`, `usertype`, `password`, `profile_photo_path`, `created_at`, `updated_at`) VALUES
 (1, 'user', 'user@gmail.com', '12345678', 'user', '$2y$12$j1P8DsRYCNHTUoj/pZjyD.UMe7KfqruTWae8RnDNtX4ONyKRAizs.', NULL, '2024-12-03 09:26:43', '2024-12-03 09:26:43'),
 (2, 'admin', 'admin@gmail.com', '12345678', 'admin', '$2y$12$/I1GBd5AaQ.fQAJkKucvN..uPYIn9yuK2qVgyjT.mJQWsQs9AI01q', NULL, '2024-12-03 09:28:40', '2024-12-03 09:28:40'),
-(3, 'Zaky', 'zaky@gmail.com', '08742121231', 'user', '$2y$12$v621sg/rbksxVIP2eSfGOOtgYrFdE6da6pOusNOMmVC4J9jjRP1jS', NULL, '2024-12-12 00:28:38', '2024-12-12 00:28:38');
 
 --
 -- Indexes for dumped tables
